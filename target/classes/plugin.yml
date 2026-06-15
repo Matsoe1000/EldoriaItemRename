@@ -1,0 +1,12 @@
+name: EldoriaItemRename
+version: '1.0.0'
+main: Dev.Mats.eldoriaItemRename.EldoriaItemRename
+api-version: '1.21'
+authors: [ Matsoe1000 ]
+commands:
+  rename:
+    description: Hernoem het item in je hand!
+    usage: <command>
+  permissions:
+    itemrename.use:
+      description: Toestemming om items te hernoemen.
